@@ -22,7 +22,7 @@
 
 ### Languages and Tools:
 <p align="left">
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,nodejs,express,py,fastapi,rust,postgres,mysql,tailwind,nextjs,docker,git,vscode,postman" />
+<img src="https://skillicons.dev/icons?i=c,cpp,java,html,css,js,ts,nodejs,express,py,fastapi,rust,postgres,mysql,tailwind,nextjs,docker,git,vscode,postman" />
 &nbsp;
 <img src="https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white" height="48" />
 </p>
@@ -34,9 +34,6 @@
 <img src="https://github-readme-stats.vercel.app/api?username=AnushiBisht&show_icons=true&theme=tokyonight&hide_border=true" width="49%" />
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=AnushiBisht&theme=tokyonight&hide_border=true" width="49%" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnushiBisht&layout=compact&theme=tokyonight&hide_border=true" width="50%" />
-
-</div>
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnushiBisht&layout=compact&theme=tokyonight&hide_border=true" width="50%" />
 
 </div>
